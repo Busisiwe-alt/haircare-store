@@ -40,6 +40,9 @@ To design, develop and deploy a cloud-based e-commerce platform that enables cus
 - Deliver a maintainable, scalable and cost-efficient solution.
 
 ## 5. High-Level Project Scope
+The scope outlined below represents the preliminary
+project scope and is subject to validation during
+requirements gathering and stakeholder approval.
 
 ### 5.1 In Scope
 
@@ -95,6 +98,7 @@ To design, develop and deploy a cloud-based e-commerce platform that enables cus
 
 ## 8. Project Assumptions
 
+- Existing sales, inventory management and customer support processes are assumed to be partially manual and will be validated during requirements gathering.
 - The business primarily serves South African customers.
 - Transactions will initially be conducted in South African Rand (ZAR).
 - The business sells physical haircare products.
